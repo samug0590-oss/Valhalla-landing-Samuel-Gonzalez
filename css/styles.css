@@ -1,0 +1,82 @@
+@import url('https://googleapis.com');
+
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+body img {
+    display: none;
+}
+
+#home {
+    display: flex;
+    flex-direction: row;
+    margin-inline: 4rem;
+}
+
+#home img {
+    height: auto;
+    width: 7%;
+    border-radius: 999px;
+}
+
+#home nav {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.brand {
+    display: flex;
+    flex-direction: row;
+    color: var(--color-accent);
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+
+@media (min-width: 768px) {
+
+}
+
+@media (min-width: 1024px) {
+        #home {
+        display: flex;
+        flex-direction: row;
+        margin-inline: 4rem;
+    }
+
+    #home img {
+        height: auto;
+        width: 7%;
+        border-radius: 999px;
+    }
+
+    #home nav {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .brand {
+        display: flex;
+        flex-direction: row;
+        color: var(--color-accent);
+        font-weight: 700;
+        font-size: 1.5rem;
+    }
+}
