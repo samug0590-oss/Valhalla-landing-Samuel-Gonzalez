@@ -22,39 +22,43 @@
     </header>
 
     <main>
-        <section>
+        <section id="hero">
             <header>
                 <h1>Soluciones inteligentes para hacer crecer</h1>
                 <h2>tu negocio en linea</h2>
             </header>
 
-            <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
-            
-            <form action="">
-                <input type="email">
-                <button type="submit">Suscribirme</button>
-            </form>
+            <div class="heroContent">
+                <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+                
+                <form action="">
+                    <input type="email" placeholder="ejemplo@gmail.com">
+                    <button type="submit">Suscribirme</button>
+                </form>
+            </div>
         </section>
 
         <section id="about">
-            <p>Nostros</p>
+            <p class="labels">Nostros</p>
 
             <header>
                 <h2>El mejor lugar para auditar tu software</h2>
             </header>
 
-            <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
+            <p class="aboutText">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
 
-            <a href="#services">Conoce más →</a>
+            <a href="#services" class="btn">Conoce más →</a>
             <img src="assets/img/persona-programando.jpg" alt="Persona programando en una laptop">
         </section>
 
         <section id="services">
+            <p class="labels">¿Como funciona?</p>
+
             <header>
                 <h2>Acompañamos a equipos en toda Latinoamérica</h2>
             </header>
 
-            <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
+            <p class="servicesText">Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
 
             <ul>
                 <li>
@@ -95,7 +99,7 @@
             <h3>¿Cómo podemos ayudarte?</h3>
             <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
             <form action="">
-                <input type="email">
+                <input type="email" placeholder="ejemplo@gmail.com">
                 <button type="submit">Suscribirme</button>
             </form>
         </section>
@@ -103,26 +107,26 @@
         <section id="testimonials">
             <header>
                 <h2>Lo que dicen nuestros clientes</h2>
-                <a href="#testimonial-1">Testimonio 1</a>
-                <a href="#testimonial-2">Testimonio 2</a>
-                <a href="#testimonial-3">Testimonio 3</a>
+                <a href="#testimonial-1" class="btn">Testimonio 1</a>
+                <a href="#testimonial-2" class="btn">Testimonio 2</a>
+                <a href="#testimonial-3" class="btn">Testimonio 3</a>
             </header>
 
-            <article id="testimonial-1">
+            <article id="testimonial-1" class="card">
                 <img src="assets/img/testimonio1.jpg" alt="">
                 <h3>Amelia Ortiz</h3>
                 <h4>Gerente general</h4>
                 <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
             </article>
 
-            <article id="testimonial-2">
+            <article id="testimonial-2" class="card">
                 <img src="assets/img/testimonio2.jpg" alt="">
                 <h3>Jacobo Restrepo</h3>
                 <h4>CTO</h4>
                 <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
             </article>
 
-            <article id="testimonial-3">
+            <article id="testimonial-3" class="card">
                 <img src="assets/img/testimonio3.jpg" alt="">
                 <h3>Mariana Quintero</h3>
                 <h4>Líder de producto</h4>
@@ -134,10 +138,12 @@
     <footer>
         <p>© 2026 Valhalla. Todos los derechos reservados.</p>
 
-        <a href="#about">Nosotros</a>
-        <a href="#services">Servicios</a>
-        <a href="#testimonials">Testimonios</a>
-        <a href="#home">Volver arriba</a>
+        <div class="footerNav">
+            <a href="#about" class="btn">Nosotros</a>
+            <a href="#services" class="btn">Servicios</a>
+            <a href="#testimonials" class="btn">Testimonios</a>
+            <a href="#home" class="btn">Volver arriba</a>
+        </div>
     </footer>
 </body>
 </html>

@@ -7,7 +7,7 @@
 
 ### Enlaces
 -Repositorio: https://github.com/samug0590-oss/Valhalla-landing-Samuel-Gonzalez.git
--Sitio publicado: 
+-Sitio publicado: 2
 
 ### Capturas
 

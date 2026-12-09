@@ -11,6 +11,11 @@
     --color-error: #FF6B6B;
 }
 
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
 body {
     font-family: 'Inter', sans-serif;
     font-weight: 400;
@@ -23,31 +28,203 @@ body img {
 }
 
 #home {
-    display: flex;
-    flex-direction: row;
-    margin-inline: 4rem;
-}
-
-#home img {
-    height: auto;
-    width: 7%;
-    border-radius: 999px;
+    margin-inline: 1rem;
 }
 
 #home nav {
     display: flex;
     flex-direction: row;
     gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#home a {
+    color: var(--color-text);
+    text-decoration: none;
 }
 
 .brand {
     display: flex;
     flex-direction: row;
+    justify-content: center;
     color: var(--color-accent);
     font-weight: 700;
     font-size: 1.5rem;
+    margin-bottom: 1rem;
 }
 
+.btn {
+    border-radius: 999px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    text-decoration: none;
+    padding: 0.5rem;
+}
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    margin-inline: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+#hero header, .heroContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.heroContent {
+    color: var(--color-muted);
+    font-size: 1rem;
+}
+
+input[type="email"] {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    border: var(--color-accent) solid;
+    border-radius: 999px;
+    padding: 0.5rem;
+}
+
+input[type="email"]:focus {
+    outline: none;
+}
+
+button[type="submit"] {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: var(--color-accent) solid;
+    border-radius: 999px;
+    padding: 0.5rem;
+}
+
+#hero h1 {
+    font-size: 1.8rem;
+    color: var(--color-accent);
+}
+
+#hero h2 {
+    font-size: 1.8rem;
+}
+
+.labels {
+    width: fit-content;
+    background-color: var(--color-surface);
+    border-radius: 999px;
+    color: var(--color-accent);
+    padding: 0.5rem;
+}
+
+#about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-inline: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.aboutText {
+    color: var(--color-muted);
+}
+
+#services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-inline: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+#services li > p {
+    color: var(--color-muted);
+    margin-bottom: 0.3rem;
+}
+
+#services li > h3 {
+    margin-bottom: 0.5rem;
+}
+
+.servicesText {
+    color: var(--color-muted);
+    margin-bottom: 1rem;
+}
+
+#faq {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-inline: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+#faq li > h2 {
+    margin-bottom: 0.5rem;
+}
+
+#faq li > p {
+    margin-bottom: 0.3rem;
+}
+
+#faq p {
+    color: var(--color-muted);
+}
+
+#testimonials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-inline: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+#testimonials header > h2 {
+    margin-bottom: 1rem;
+}
+
+#testimonials header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.card {
+    background-color: var(--color-surface);
+    margin-bottom: 1rem;
+    border-radius: 24px;
+    padding: 1rem;
+}
+
+.card:target {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-inline: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footerNav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
 
 @media (min-width: 768px) {
 
